@@ -1,5 +1,7 @@
 Welcome to the twikoo wiki!
 
+> **这里是与开发 Twikoo 相关的文档，有关如何使用请跳转至 [twikoo.js.org](https://twikoo.js.org/)**
+
 # 本地开发
 
 1. 安装 node.js 12 或以上版本
