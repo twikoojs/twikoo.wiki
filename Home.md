@@ -22,3 +22,7 @@ Welcome to the twikoo wiki!
 # 修改文档本地预览端口号
 
 编辑 `docs/.vuepress/config.js`，在 `module.exports = {` 后面加一行 `port: 9821,`
+
+# 云函数代码调试
+
+腾讯云云函数暂时无法调试，Vercel function 调试请 [参考 vercel CLI 文档](https://vercel.com/docs/cli#commands/dev)
