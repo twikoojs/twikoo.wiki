@@ -4,7 +4,7 @@ Welcome to the twikoo wiki!
 
 # 本地开发
 
-1. 安装 node.js 12 或以上版本
+1. 安装 node.js 14 或以上版本
 2. 执行 `npm i -g yarn` 安装 yarn
 3. 拉取 twikoo 源代码，进入源代码根目录
 4. 执行 `yarn`
@@ -13,7 +13,7 @@ Welcome to the twikoo wiki!
 
 # 文档本地预览
 
-1. 安装 node.js 12 或以上版本
+1. 安装 node.js 14 或以上版本
 2. 执行 `npm i -g yarn` 安装 yarn
 3. 拉取 twikoo 源代码，进入源代码根目录
 4. 执行 `cd docs`
