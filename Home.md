@@ -37,9 +37,9 @@ Welcome to the twikoo wiki!
 1. 关闭 `增强 Web 安全性` 功能。
 1. 添加 `[*.]vercel.com` 到例外。
 1. 手动部署。
-  1. fork twikoo 仓库
-  1. 在 https://vercel.com/dashboard 中点击 new project
-  1. 在左侧选择刚刚 fork 的 twikoo 仓库，点击 import
-  1. 点击 ROOT DIRECTORY 右侧的 edit，依次选择 src、vercel-min
-  1. 点击 Environment Variables，把数据库地址（`MONGODB_URI`）配进去
-  1. 点击 deploy
+    1. fork twikoo 仓库
+    1. 在 https://vercel.com/dashboard 中点击 new project
+    1. 在左侧选择刚刚 fork 的 twikoo 仓库，点击 import
+    1. 点击 ROOT DIRECTORY 右侧的 edit，依次选择 src、vercel-min
+    1. 点击 Environment Variables，把数据库地址（`MONGODB_URI`）配进去
+    1. 点击 deploy
