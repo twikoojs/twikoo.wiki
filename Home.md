@@ -28,3 +28,18 @@ Welcome to the twikoo wiki!
 # 云函数代码调试
 
 腾讯云云函数暂时无法调试，Vercel function 调试请 [参考 vercel CLI 文档](https://vercel.com/docs/cli#commands/dev)
+
+# Vercel 一键部署无法选择 git scope 且无法输入 repository name 临时解决方案
+
+以下几种解决方法，选择其一即可——
+
+1. 使用 Microsoft Edge 以外的浏览器。
+1. 关闭 `增强 Web 安全性` 功能。
+1. 添加 `[*.]vercel.com` 到例外。
+1. 手动部署。
+  1. fork twikoo 仓库
+  1. 在 https://vercel.com/dashboard 中点击 new project
+  1. 在左侧选择刚刚 fork 的 twikoo 仓库，点击 import
+  1. 点击 ROOT DIRECTORY 右侧的 edit，依次选择 src、vercel-min
+  1. 点击 Environment Variables，把数据库地址（`MONGODB_URI`）配进去
+  1. 点击 deploy
