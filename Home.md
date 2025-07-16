@@ -10,6 +10,7 @@ Welcome to the twikoo wiki!
 4. 执行 `yarn`
 5. 执行 `yarn dev`
 6. 浏览器打开 `http://localhost:9820` 即可调试
+7. 执行 `yarn build` 即可编译打包，最终产物在 `dist` 目录中
 
 # 文档本地预览
 
